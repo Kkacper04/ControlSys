@@ -1,0 +1,26 @@
+# Środowisko wirtualne
+venv/
+env/
+.env
+
+# Pliki tymczasowe i cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Katalogi z danymi (aby nie wrzucać tysięcy zdjęć)
+_INBOX_/
+OWOCE_SWIEZE/
+OWOCE_ZGNITE/
+zbior/
+
+# Wyniki uczenia YOLO (wagi modeli mogą być bardzo duże)
+runs/
+modele_owocowe/
+*.pt
+
+# Pliki systemowe
+.DS_Store
+Thumbs.db
