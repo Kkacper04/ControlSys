@@ -86,7 +86,6 @@ class App(ctk.CTk):
                 img.thumbnail((500, 500))
                 ctk_image = ctk.CTkImage(light_image=img, dark_image=img, size=img.size)
                 self.image_label.configure(image=ctk_image, text="")
-                self.image_label.image = ctk_image
             except Exception as e:
                 print(f"Błąd odczytu podglądu: {e}")
 
